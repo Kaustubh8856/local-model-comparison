@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Results
+output/
+*.log
+
+# Models and weights
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Private data, keys and tokens
+private/
+.env
+.env.*
+*.key
+*.pem
